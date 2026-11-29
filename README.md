@@ -1,5 +1,6 @@
-# BHL-Geräte-Schema – Verteilung
+# BHL-Geräte-Schema – Updates
 
-Hier liegen nur die Installer (unter **Releases**) und der signierte Produktkatalog (`catalog.json`).
+Dieses Repository dient nur der automatischen Aktualisierung bereits installierter Apps.
+Die Dateien sind verschlüsselt und ohne installierte App nicht verwendbar.
 
-**Download:** [Neueste Version](../../releases/latest)
+Den Installer erhalten Sie direkt von Bosshard HomeLink AG.
